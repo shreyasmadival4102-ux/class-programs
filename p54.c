@@ -1,0 +1,24 @@
+#include <stdio.h>
+void main()
+{
+int abc[3][3];
+int i, j;
+for(i=0;i<3;i++)
+{
+for(j=0;j<3;j++)
+{
+printf("Enter value for abc[%d][%d]:\n",i,j);
+scanf("%d",&abc[i][j]);
+}
+}
+printf("Elements Entered :\n");
+for(i=0;i<3;i++)
+{
+for(j=0;j<3;j++)
+{
+printf("%d\t",abc[i][j]);
+}
+printf("\n");
+}
+}
+ 
